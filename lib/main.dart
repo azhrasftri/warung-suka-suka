@@ -150,7 +150,7 @@ class _BerandaScreenState extends State<BerandaScreen> {
   final List _categories = [
     {
       'name': 'Kebab',
-      'image': 'assets/images/cat_kebab.png',
+      'image': 'assets/images/cat_kebab.jpg',
       'fallbackIcon': Icons.wrap_text_rounded,
     },
     {
@@ -160,7 +160,7 @@ class _BerandaScreenState extends State<BerandaScreen> {
     },
     {
       'name': 'Dimsum',
-      'image': 'assets/images/cat_dimsum.png',
+      'image': 'assets/images/cat_dimsum.jpg',
       'fallbackIcon': Icons.tapas_rounded,
     },
     {
